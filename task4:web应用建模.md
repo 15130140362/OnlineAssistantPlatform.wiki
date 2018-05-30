@@ -5,3 +5,6 @@
 * ### 2.内容（马超，孙义）
 * ### 3.超文本（程勇志，张海波）
 * ### 4.适应性（丁琪，郝彦济）
+* 1.2 活动图
+* 1.2.1 学生用户
+![activity](https://github.com/15130140362/webBigWork/blob/master/images/1.2.jpg)
