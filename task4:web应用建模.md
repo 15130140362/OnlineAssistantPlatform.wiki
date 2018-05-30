@@ -21,4 +21,6 @@
 * 3.2动态建模
 ![超文本动态](https://github.com/15130140362/webBigWork/blob/master/images/3.2.png)
 * ### 4.适应性（丁琪，郝彦济）
+4.1 静态建模
+
 
