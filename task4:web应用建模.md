@@ -8,6 +8,13 @@
 * 1.2.2 老师用户
 ![1.2.2](https://github.com/15130140362/webBigWork/blob/master/images/1.3.jpg)
 * ### 2.内容（马超，孙义）
+* 2.2 动态建模
+* 2.2.1 学生
+![studentContent](https://github.com/15130140362/webBigWork/blob/master/images/students.jpg)
+* 学生登陆成功之后，即可选择自己所加入的课程，当自己有所选的课程时，可通过第三方平台对资料进行下载，公告进行获取，作业线下或线上完成并提交，也可选择问题管理，对大家的问题进行回答并提交，或对自己的问题做出提问；
+* 2.2.2 教师
+![teacherContent](https://github.com/15130140362/webBigWork/blob/master/images/teacher.jpg)
+* 老师登录成功之后，选择开设课堂，即可进行布置作业，资料上传及公告发布，同时包括对学生们的问题进行解答；
 * ### 3.超文本（程勇志，张海波）
 * 3.1静态建模
 ![超文本静态](https://github.com/15130140362/webBigWork/blob/master/images/3.1.png)
