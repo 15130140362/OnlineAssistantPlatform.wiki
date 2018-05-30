@@ -9,6 +9,7 @@
 ![1.2.2](https://github.com/15130140362/webBigWork/blob/master/images/1.3.jpg)
 * ### 2.内容（马超，孙义）
 * 2.1 静态建模
+
 ![内容静态建模](https://github.com/15130140362/webBigWork/blob/master/images/2.2.jpg)
 * 2.2 动态建模
 * 2.2.1 学生
