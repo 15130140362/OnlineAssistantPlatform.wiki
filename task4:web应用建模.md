@@ -27,5 +27,6 @@
 * 4.1 静态建模
 ![适应性静态建模](https://github.com/15130140362/webBigWork/blob/master/images/adapts.png)
 * 4.2 动态建模
+
 ![动态](https://github.com/15130140362/webBigWork/blob/master/images/adaptAc.png)
 ![动态](https://github.com/15130140362/webBigWork/blob/master/images/AdaptAc%20(2).png)
