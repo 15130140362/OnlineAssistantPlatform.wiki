@@ -9,4 +9,4 @@
 * 简单的图示表示这三层功能的划分
 * ![arch](https://github.com/15130140362/webBigWork/blob/master/images/architecture.png)
 * java EE 应用框架
-* 
+* ![应用框架设计](https://github.com/15130140362/webBigWork/blob/master/images/application.png)
