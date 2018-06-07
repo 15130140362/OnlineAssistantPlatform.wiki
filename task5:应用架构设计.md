@@ -8,5 +8,5 @@
 >     但我们在用心设计各个模块的时候就会增加了更多的不必要的复杂性，各个模块相互独立这样的话我们就会增加更多故障点。
 * 简单的图示表示这三层功能的划分
 * ![arch](https://github.com/15130140362/webBigWork/blob/master/images/architecture.png)
-* 应用框架
+* java EE 应用框架
 * 
