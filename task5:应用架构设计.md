@@ -8,5 +8,10 @@
 >     但我们在用心设计各个模块的时候就会增加了更多的不必要的复杂性，各个模块相互独立这样的话我们就会增加更多故障点。
 * 简单的图示表示这三层功能的划分
 * ![arch](https://github.com/15130140362/webBigWork/blob/master/images/MVC_1.png)
-* java EE 应用框架
+* view:使用Tymeleaf模板引擎渲染，负责展示基本界面。
+controller：处理跳转和响应，处理http请求
+model（JavaBean）：由一些具有私有属性的Java类组成，对外提供get和set方法。JavaBean负责数据，负责处理视图层和业务逻辑之间的通信。
+service；业务处理类，对数据进行一些预处理。
+DAO：数据访问层，JDBC调用存储过程，从数据库（DataBase）那里获取到数据，再封装到Model实体类中去。 
+
 * ![应用框架设计](https://github.com/15130140362/webBigWork/blob/master/images/MVC_2.png)
