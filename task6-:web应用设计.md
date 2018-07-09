@@ -1,4 +1,4 @@
-![设计图](https://github.com/15130140362/webBigWork/blob/master/images/web_design.png)
+![设计图](https://github.com/15130140362/savePictureAndOther/blob/master/picture/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E2%80%94%E2%80%945.png)
 * ### 交互设计
 1. 交互设计的过程中我们将Web应用的可视性、动态性、功能性和技术性元素的交织，目的是很好地将这些元素综合并解决相互之间
 的冲突，以提供给用户感兴趣的、有吸引力、一致的和易于理解的体验。
