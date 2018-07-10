@@ -2,7 +2,7 @@
 * 编写测试套件对项目进行基础测试，测试结果如图：
 ![测试](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E6%B5%8B%E8%AF%95.png)
 ### 功能性测试
-[功能性测试链接](https://github.com/15130140362/webBigWork/wiki/task7:Web%E5%BA%94%E7%94%A8%E6%9E%84%E5%BB%BA)
+[web构建的时候附带功能性测试链接](https://github.com/15130140362/webBigWork/wiki/task7:Web%E5%BA%94%E7%94%A8%E6%9E%84%E5%BB%BA)
 ### 安全测试
 * SQL注入测试
 * 访问权限测试， 每一个url请求都会跳转到/login进行登录
