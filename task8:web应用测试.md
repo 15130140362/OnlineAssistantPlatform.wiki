@@ -1,4 +1,12 @@
 ### junit测试
 * 编写测试套件对项目进行基础测试，测试结果如图：
 ![测试](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E6%B5%8B%E8%AF%95.png)
-
+### 功能性测试
+[功能性测试链接](https://github.com/15130140362/webBigWork/wiki/task7:Web%E5%BA%94%E7%94%A8%E6%9E%84%E5%BB%BA)
+### 安全测试
+* SQL注入测试
+* 访问权限测试， 每一个url请求都会跳转到/login进行登录
+![跳转](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E8%B7%B3%E8%BD%AC.png)
+* 网页部分功能可见性的测试，例如斜面的资源模块
+![不可见](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E4%B8%8D%E5%8F%AF%E8%A7%81.png)
+![可见](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%8F%AF%E8%A7%81.png)
