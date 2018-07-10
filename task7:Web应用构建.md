@@ -23,7 +23,7 @@
 ![学生登录后的也页面](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%AD%A6%E7%94%9F%E7%99%BB%E5%BD%95%E5%90%8E%E7%9A%84%E7%95%8C%E9%9D%A2.png)
 ![resourceandquestion](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%AD%A6%E7%94%9F%E7%99%BB%E9%99%86%E5%90%8E%E6%9F%A5%E7%9C%8B%E8%B5%84%E6%BA%90%E9%97%AE%E9%A2%98.png)
 ![下载资源](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%AD%A6%E7%94%9F%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD.png)
-* 学生参与到问题的讨论，并且上传资源
+* 学生可以进行提问，参与到问题的讨论，并且上传资源
 ![提问](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E6%8F%90%E9%97%AE.png)
 ![学生讨论](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%AD%A6%E7%94%9F%E5%8F%82%E4%B8%8E%E5%88%B0%E9%97%AE%E9%A2%98%E8%AE%A8%E8%AE%BA.png)
 ![上传资源](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E4%B8%8A%E4%BC%A0%E8%B5%84%E6%BA%90.png)
