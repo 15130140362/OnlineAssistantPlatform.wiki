@@ -1,1 +1,10 @@
-项目登陆主页:
+项目登陆主页面:
+![home](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/home.png)
+注册页面
+![注册](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/register.png)
+发送验证码进行验证
+![验证码](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E9%AA%8C%E8%AF%81%E7%A0%81%E9%AA%8C%E8%AF%81.png)
+邮箱收到的验证码
+![验证码](https://github.com/15130140362/savePictureAndOther/blob/master/%E9%82%AE%E7%AE%B1%E6%94%B6%E5%88%B0%E7%9A%84%E9%AA%8C%E8%AF%81%E7%A0%81.png)
+使用注册的用户进行登录进入学生中心
+![个人中心](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E6%B3%A8%E5%86%8C%E5%90%8E%E8%BF%9B%E5%85%A5%E8%AF%BE%E5%A0%82.png)
