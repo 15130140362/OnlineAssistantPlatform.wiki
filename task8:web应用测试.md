@@ -7,6 +7,6 @@
 * SQL注入测试
 * 访问权限测试， 每一个url请求都会跳转到/login进行登录
 ![跳转](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E8%B7%B3%E8%BD%AC.png)
-* 网页部分功能可见性的测试，例如斜面的资源模块
+* 网页部分功能可见性的测试，例如界面的资源模块
 ![不可见](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E4%B8%8D%E5%8F%AF%E8%A7%81.png)
 ![可见](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E5%8F%AF%E8%A7%81.png)
