@@ -7,3 +7,4 @@
 * ## [阶段性task展示ppt](https://github.com/15130140362/webBigWork/wiki/Web%E7%AD%94%E8%BE%A9PPT)
 * ## [task7:web应用构建](https://github.com/15130140362/webBigWork/wiki/task7:Web%E5%BA%94%E7%94%A8%E6%9E%84%E5%BB%BA)
 * ## [task8:web应用测试](https://github.com/15130140362/webBigWork/wiki/task8:web%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95)
+* ## [测试和运行结果](https://github.com/15130140362/webBigWork/wiki/%E6%B5%8B%E8%AF%95%E5%92%8C%E8%BF%90%E8%A1%8C%E7%BB%93%E6%9E%9C)
