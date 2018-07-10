@@ -10,6 +10,6 @@
 ![个人中心](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E6%B3%A8%E5%86%8C%E5%90%8E%E8%BF%9B%E5%85%A5%E8%AF%BE%E5%A0%82.png)
 * 点击发送申请
 ![点击申请后](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E7%82%B9%E5%87%BB%E7%94%B3%E8%AF%B7%E8%AF%BE%E5%A0%82.png)
-* 老师用户登陆后收到自己课堂的申请信息：
+* 老师用户登陆后收到自己课堂的申请信息，老师可以同意也可以拒绝：
 ![申请信息](https://github.com/15130140362/savePictureAndOther/blob/master/webProjectShow/%E8%80%81%E5%B8%88%E7%99%BB%E9%99%86%E5%90%8E%E6%9F%A5%E7%9C%8B%E5%88%B0%E7%94%B3%E8%AF%B7%E4%BF%A1%E6%81%AF.png)
 
