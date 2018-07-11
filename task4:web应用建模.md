@@ -8,7 +8,7 @@
 ![activity](https://github.com/15130140362/savePictureAndOther/blob/master/picture/%E5%AD%A6%E7%94%9F%E5%8A%A8%E6%80%81%E5%8A%9F%E8%83%BD%E5%BB%BA%E6%A8%A1.png)
 * 1.2.2 老师用户
 ![1.2.2](https://github.com/15130140362/savePictureAndOther/blob/master/picture/%E8%80%81%E5%B8%88%E5%8A%A8%E6%80%81%E5%8A%9F%E8%83%BD%E5%BB%BA%E6%A8%A1.png)
-* ### 2.内容（马超，孙义）
+* ### 2.内容（马超，孙译）
 * 2.1 静态建模
 
 ![内容静态建模](https://github.com/15130140362/savePictureAndOther/blob/master/picture/%E9%9D%99%E6%80%81%E5%86%85%E5%AE%B9%E5%BB%BA%E6%A8%A1.png)
